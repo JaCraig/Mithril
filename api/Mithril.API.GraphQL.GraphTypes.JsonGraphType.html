@@ -23,10 +23,16 @@
       <meta name="loc:tocFilter" content="Filter by title">
       <meta name="loc:nextArticle" content="Next">
       <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
       <meta name="loc:themeLight" content="Light">
       <meta name="loc:themeDark" content="Dark">
       <meta name="loc:themeAuto" content="Auto">
       <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
       <meta name="loc:copy" content="Copy">
       <meta name="loc:downloadPdf" content="Download PDF">
 
@@ -89,7 +95,8 @@
 
 
   <h1 id="Mithril_API_GraphQL_GraphTypes_JsonGraphType" data-uid="Mithril.API.GraphQL.GraphTypes.JsonGraphType" class="text-break">
-Class JsonGraphType  <a class="header-action link-secondary" title="View source" href="https://github.com/JaCraig/Mithril/blob/main/src/Mithril.API.GraphQL/GraphTypes/JsonGraphType.cs/#L12"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Class JsonGraphType</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/JaCraig/Mithril/blob/main/src/Mithril.API.GraphQL/GraphTypes/JsonGraphType.cs/#L12"><i class="bi bi-code-slash"></i></a>
   </h1>
 
   <div class="facts text-secondary">
@@ -242,11 +249,11 @@ the library and will be taken out once merged into main on GraphQL.Net)</p>
 </h2>
 
 
-  <a id="Mithril_API_GraphQL_GraphTypes_JsonGraphType_CanParseLiteral_" data-uid="Mithril.API.GraphQL.GraphTypes.JsonGraphType.CanParseLiteral*"></a>
+  <a id="Mithril_API_GraphQL_GraphTypes_JsonGraphType_CanParseLiteral_" data-uid="Mithril.API.GraphQL.GraphTypes.JsonGraphType.CanParseLiteral*" data-overload></a>
 
   <h3 id="Mithril_API_GraphQL_GraphTypes_JsonGraphType_CanParseLiteral_GraphQLParser_AST_GraphQLValue_" data-uid="Mithril.API.GraphQL.GraphTypes.JsonGraphType.CanParseLiteral(GraphQLParser.AST.GraphQLValue)">
-  CanParseLiteral(GraphQLValue)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/JaCraig/Mithril/blob/main/src/Mithril.API.GraphQL/GraphTypes/JsonGraphType.cs/#L27"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">CanParseLiteral(GraphQLValue)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/JaCraig/Mithril/blob/main/src/Mithril.API.GraphQL/GraphTypes/JsonGraphType.cs/#L27"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Checks for literal input coercion possibility. It takes an abstract syntax tree (AST)
@@ -285,11 +292,11 @@ getting those values, i.e. without boxing. <br><br> This method must return <a h
 
 
 
-  <a id="Mithril_API_GraphQL_GraphTypes_JsonGraphType_CanParseValue_" data-uid="Mithril.API.GraphQL.GraphTypes.JsonGraphType.CanParseValue*"></a>
+  <a id="Mithril_API_GraphQL_GraphTypes_JsonGraphType_CanParseValue_" data-uid="Mithril.API.GraphQL.GraphTypes.JsonGraphType.CanParseValue*" data-overload></a>
 
   <h3 id="Mithril_API_GraphQL_GraphTypes_JsonGraphType_CanParseValue_System_Object_" data-uid="Mithril.API.GraphQL.GraphTypes.JsonGraphType.CanParseValue(System.Object)">
-  CanParseValue(object?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/JaCraig/Mithril/blob/main/src/Mithril.API.GraphQL/GraphTypes/JsonGraphType.cs/#L42"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">CanParseValue(object?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/JaCraig/Mithril/blob/main/src/Mithril.API.GraphQL/GraphTypes/JsonGraphType.cs/#L42"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Checks for value input coercion possibility. Argument values can not only provided via
@@ -330,11 +337,11 @@ validate input values without directly getting those values, i.e. without boxing
 
 
 
-  <a id="Mithril_API_GraphQL_GraphTypes_JsonGraphType_ParseLiteral_" data-uid="Mithril.API.GraphQL.GraphTypes.JsonGraphType.ParseLiteral*"></a>
+  <a id="Mithril_API_GraphQL_GraphTypes_JsonGraphType_ParseLiteral_" data-uid="Mithril.API.GraphQL.GraphTypes.JsonGraphType.ParseLiteral*" data-overload></a>
 
   <h3 id="Mithril_API_GraphQL_GraphTypes_JsonGraphType_ParseLiteral_GraphQLParser_AST_GraphQLValue_" data-uid="Mithril.API.GraphQL.GraphTypes.JsonGraphType.ParseLiteral(GraphQLParser.AST.GraphQLValue)">
-  ParseLiteral(GraphQLValue)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/JaCraig/Mithril/blob/main/src/Mithril.API.GraphQL/GraphTypes/JsonGraphType.cs/#L57"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">ParseLiteral(GraphQLValue)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/JaCraig/Mithril/blob/main/src/Mithril.API.GraphQL/GraphTypes/JsonGraphType.cs/#L57"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Literal input coercion. It takes an abstract syntax tree (AST) element from a schema
@@ -375,11 +382,11 @@ SHOULD be overridden by descendants.</p>
 
 
 
-  <a id="Mithril_API_GraphQL_GraphTypes_JsonGraphType_ParseValue_" data-uid="Mithril.API.GraphQL.GraphTypes.JsonGraphType.ParseValue*"></a>
+  <a id="Mithril_API_GraphQL_GraphTypes_JsonGraphType_ParseValue_" data-uid="Mithril.API.GraphQL.GraphTypes.JsonGraphType.ParseValue*" data-overload></a>
 
   <h3 id="Mithril_API_GraphQL_GraphTypes_JsonGraphType_ParseValue_System_Object_" data-uid="Mithril.API.GraphQL.GraphTypes.JsonGraphType.ParseValue(System.Object)">
-  ParseValue(object?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/JaCraig/Mithril/blob/main/src/Mithril.API.GraphQL/GraphTypes/JsonGraphType.cs/#L74"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">ParseValue(object?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/JaCraig/Mithril/blob/main/src/Mithril.API.GraphQL/GraphTypes/JsonGraphType.cs/#L74"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Value input coercion. Argument values can not only provided via GraphQL syntax inside a
